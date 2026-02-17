@@ -1,0 +1,8 @@
+20      | 0.05      | 0.04      | 0.03      | 0.04      | 0.75    | 3.00    %
+
+ANALIZA
+=======
+Timp secvential (1 thread): .03s
+Numar optim thread-uri: 4 (pentru acest set de date)
+Speedup maxim: x
+

@@ -1,0 +1,14 @@
+*.zip
+README.pdf
+
+# Ignore the debug/test
+debug/
+*.json
+output/
+
+# Java/C Clean-up
+*.class
+*.o
+*.exe
+.idea/
+.vscode/
